@@ -1,0 +1,16 @@
+# aws-fleet-migration-kit
+# .gitignore — nunca commitear valores reales.
+restore.env
+*.env
+config/restore.env
+**/*.pem
+**/*.key
+*.age
+credentials*
+secrets*
+**/.aws/
+**/.ssh/
+*-MANIFEST.txt
+*.tar.zst.part-*
+*.log
+restore-work/
